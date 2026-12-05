@@ -1,0 +1,8 @@
+Ryan Kern personal website — prebuilt static files, December 5, 2026.
+
+Upload the CONTENTS of this ZIP into your static host's public folder. index.html and assets/ must be at the document root. No backend, database, API keys or build step is required for these compiled files.
+
+To edit and rebuild, use the separate ryan-kern-website-source.zip and its README.md.
+The domain is intentionally unset: choose your new public URL in site.config.ts and rebuild from source if you want canonical tags and a sitemap.
+Google Fonts require an internet connection; system fonts are used as fallbacks.
+This export does not move your domain or change DNS. No deployment has been performed.
